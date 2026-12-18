@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Trio | IT Team Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio của nhóm IT gồm 3 thành viên: Back-end Designer, Front-end Designer và Tester."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle background grid & glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--cyan" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--violet" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#about" class="brand" aria-label="Trang chủ">
+        <span class="brand__bracket">&lt;</span>DEV<span class="brand__dot">.</span>TRIO<span class="brand__bracket">/&gt;</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Mở menu điều hướng"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Điều hướng chính">
+        <a href="#about" class="nav-link active" data-section="about">
+          <span class="mono-idx">01.</span> Giới thiệu
+        </a>
+        <a href="#members" class="nav-link" data-section="members">
+          <span class="mono-idx">02.</span> Thành viên
+        </a>
+        <a href="#achievements" class="nav-link" data-section="achievements">
+          <span class="mono-idx">03.</span> Thành tựu
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         PHẦN 1: GIỚI THIỆU CHUNG VỀ NHÓM
+         ===================================================== -->
+    <section id="about" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="mono">SYSTEM.ONLINE // 3-MEMBER IT SQUAD</span>
+          </div>
+
+          <h1 class="hero-title">
+            Kiến tạo sản phẩm số
+            <span class="gradient-text">chuẩn mực &amp; bền vững</span>
+          </h1>
+
+          <p class="hero-desc">
+            Chúng tôi là một nhóm kỹ thuật công nghệ thông tin trẻ trung, kết hợp chặt chẽ giữa
+            <strong>tư duy hệ thống</strong>, <strong>trải nghiệm người dùng</strong> và
+            <strong>kiểm thử chất lượng nghiêm ngặt</strong>. Với quy mô gọn nhẹ gồm 3 mảnh ghép
+            chuyên biệt, nhóm tối ưu tốc độ phối hợp để biến ý tưởng thành sản phẩm hoàn chỉnh.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#members" class="btn btn--primary">
+              Khám phá đội ngũ
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#achievements" class="btn btn--ghost">
+              Xem thành tựu nhóm
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <span class="metric-value mono">03</span>
+              <span class="metric-label">Thành viên chuyên môn hóa</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value mono">360°</span>
+              <span class="metric-label">Quy trình Design - Build - Test</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value mono">100%</span>
+              <span class="metric-label">Cam kết chất lượng đầu ra</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Terminal Card -->
+        <div class="terminal-window reveal" aria-label="Thông tin tóm tắt nhóm dưới dạng terminal">
+          <div class="terminal-header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+            </div>
+            <span class="terminal-title mono">team-profile.json — bash</span>
+          </div>
+
+          <div class="terminal-body mono">
+            <div class="cmd-line">
+              <span class="prompt">$</span>
+              <span id="typed-command" class="typed-text">cat team-profile.json</span>
+              <span class="cursor" aria-hidden="true"></span>
+            </div>
+
+            <pre class="json-block"><code>{
+  <span class="key">"teamName"</span>: <span class="str">"DEV.TRIO"</span>,
+  <span class="key">"focus"</span>: <span class="str">"End-to-End Software Delivery"</span>,
+  <span class="key">"workflow"</span>: [
+    <span class="str">"System Architecture &amp; API"</span>,
+    <span class="str">"UI/UX &amp; Interactive Front-end"</span>,
+    <span class="str">"Automated &amp; Manual QA"</span>
+  ],
+  <span class="key">"coreValues"</span>: [
+    <span class="str">"Clean Code"</span>,
+    <span class="str">"High Performance"</span>,
+    <span class="str">"Zero Critical Bugs"</span>
+  ],
+  <span class="key">"status"</span>: <span class="bool">true</span>
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PHẦN 2: GIỚI THIỆU TỪNG THÀNH VIÊN
+         ===================================================== -->
+    <section id="members" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">02 // CORE TEAM</span>
+          <h2 class="section-title">Ba mảnh ghép tạo nên sức mạnh</h2>
+          <p class="section-subtitle">
+            Mỗi thành viên đảm nhận một vai trò cốt lõi trong vòng đời phát triển phần mềm, đảm bảo
+            sản phẩm vừa mạnh mẽ bên trong, tinh tế bên ngoài và ổn định khi vận hành.
+          </p>
+        </div>
+
+        <div class="members-grid">
+          <!-- Member 1: Back-end Designer -->
+          <article class="member-card reveal" data-accent="cyan">
+            <div class="member-card__top">
+              <div class="avatar avatar--cyan" aria-hidden="true">
+                <span class="mono">BE</span>
+              </div>
+              <span class="role-badge role-badge--cyan mono">Back-end Designer</span>
+            </div>
+
+            <div class="member-info">
+              <h3 class="member-name">Thành viên 01 — [Tên thành viên]</h3>
+              <p class="member-tagline mono">System Architecture &amp; API Design</p>
+              <p class="member-bio">
+                Chịu trách nhiệm thiết kế kiến trúc hệ thống, cơ sở dữ liệu và các API hiệu năng cao.
+                Đảm bảo tính bảo mật, khả năng mở rộng và sự ổn định cho toàn bộ hạ tầng phía sau.
+              </p>
+            </div>
+
+            <div class="member-focus">
+              <h4 class="focus-heading mono">Nhiệm vụ chính</h4>
+              <ul class="focus-list">
+                <li>Thiết kế Database Schema &amp; luồng dữ liệu</li>
+                <li>Xây dựng RESTful / GraphQL API &amp; Auth</li>
+                <li>Tối ưu truy vấn, caching và bảo mật hệ thống</li>
+              </ul>
+            </div>
+
+            <div class="tech-tags" aria-label="Công nghệ tiêu biểu">
+              <span class="tag">Node.js / Java / Go</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Redis</span>
+              <span class="tag">Docker</span>
+            </div>
+          </article>
+
+          <!-- Member 2: Front-end Designer -->
+          <article class="member-card reveal" data-accent="violet">
+            <div class="member-card__top">
+              <div class="avatar avatar--violet" aria-hidden="true">
+                <span class="mono">FE</span>
+              </div>
+              <span class="role-badge role-badge--violet mono">Front-end Designer</span>
+            </div>
+
+            <div class="member-info">
+              <h3 class="member-name">Thành viên 02 — [Tên thành viên]</h3>
+              <p class="member-tagline mono">UI Engineering &amp; User Experience</p>
+              <p class="member-bio">
+                Biến các ý tưởng và bản thiết kế thành giao diện web trực quan, mượt mà và chuẩn
+                responsive trên mọi thiết bị. Luôn đặt trải nghiệm và cảm nhận người dùng lên hàng đầu.
+              </p>
+            </div>
+
+            <div class="member-focus">
+              <h4 class="focus-heading mono">Nhiệm vụ chính</h4>
+              <ul class="focus-list">
+                <li>Thiết kế giao diện UI/UX &amp; Design System</li>
+                <li>Phát triển component tương tác mượt mà</li>
+                <li>Tối ưu tốc độ tải trang &amp; khả năng truy cập</li>
+              </ul>
+            </div>
+
+            <div class="tech-tags" aria-label="Công nghệ tiêu biểu">
+              <span class="tag">HTML5 / CSS3</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">React / Next.js</span>
+              <span class="tag">Figma</span>
+            </div>
+          </article>
+
+          <!-- Member 3: Tester -->
+          <article class="member-card reveal" data-accent="emerald">
+            <div class="member-card__top">
+              <div class="avatar avatar--emerald" aria-hidden="true">
+                <span class="mono">QA</span>
+              </div>
+              <span class="role-badge role-badge--emerald mono">Tester / QA</span>
+            </div>
+
+            <div class="member-info">
+              <h3 class="member-name">Thành viên 03 — [Tên thành viên]</h3>
+              <p class="member-tagline mono">Quality Assurance &amp; Reliability</p>
+              <p class="member-bio">
+                Người gác cổng chất lượng cho mọi tính năng trước khi đến tay người dùng. Lên kế hoạch
+                kiểm thử, phát hiện sớm lỗi logic, giao diện và đảm bảo hệ thống vận hành không sai sót.
+              </p>
+            </div>
+
+            <div class="member-focus">
+              <h4 class="focus-heading mono">Nhiệm vụ chính</h4>
+              <ul class="focus-list">
+                <li>Viết Test Plan, Test Case &amp; Checklist</li>
+                <li>Thực hiện kiểm thử chức năng, API &amp; UI</li>
+                <li>Quản lý bug lifecycle &amp; kiểm thử hồi quy</li>
+              </ul>
+            </div>
+
+            <div class="tech-tags" aria-label="Công nghệ tiêu biểu">
+              <span class="tag">Manual Testing</span>
+              <span class="tag">Playwright / Selenium</span>
+              <span class="tag">Postman</span>
+              <span class="tag">Jira</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PHẦN 3: NHỮNG GÌ NHÓM ĐÃ LÀM ĐƯỢC
+         ===================================================== -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">03 // ACHIEVEMENTS &amp; PROJECTS</span>
+          <h2 class="section-title">Những gì nhóm đã làm được</h2>
+          <p class="section-subtitle">
+            Hành trình thực chiến qua 4 dự án trọng tâm, giúp cả nhóm làm chủ từ cơ chế render,
+            phân quyền hệ thống đến xử lý lưu trữ tệp và giao tiếp thời gian thực.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Dự án 1 -->
+          <article class="project-card reveal" data-accent="cyan">
+            <div class="project-card__top">
+              <span class="project-index mono">PROJECT_01</span>
+              <span class="project-badge project-badge--cyan mono">CSR &amp; SSR</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Trang web quản lý sinh viên</h3>
+              <p class="project-desc">
+                Hệ thống quản lý thông tin và hồ sơ sinh viên được xây dựng nhằm nghiên cứu chuyên sâu
+                và đối chiếu trực tiếp hai mô hình render phổ biến trên web hiện đại.
+              </p>
+              <ul class="project-highlights">
+                <li>Thực hành triển khai luồng tải dữ liệu theo Client-Side Rendering (CSR)</li>
+                <li>Xây dựng và so sánh hiệu năng, SEO với Server-Side Rendering (SSR)</li>
+              </ul>
+            </div>
+
+            <div class="tech-tags" aria-label="Kiến thức và công nghệ">
+              <span class="tag">Client-Side Rendering</span>
+              <span class="tag">Server-Side Rendering</span>
+              <span class="tag">Quản lý dữ liệu</span>
+            </div>
+          </article>
+
+          <!-- Dự án 2 -->
+          <article class="project-card reveal" data-accent="violet">
+            <div class="project-card__top">
+              <span class="project-index mono">PROJECT_02</span>
+              <span class="project-badge project-badge--violet mono">CRUD &amp; Security</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Quản lý nhà hàng — CRISPY HOUSE</h3>
+              <p class="project-desc">
+                Ứng dụng web phục vụ vận hành nhà hàng CRISPY HOUSE, tập trung vào tính chặt chẽ của
+                nghiệp vụ quản trị và kiểm soát bảo mật truy cập theo vai trò.
+              </p>
+              <ul class="project-highlights">
+                <li>Xây dựng đầy đủ luồng nghiệp vụ CRUD cho thực đơn, đơn hàng và vận hành</li>
+                <li>Triển khai xác thực (Authentication) &amp; phân quyền (Authorization) chặt chẽ</li>
+              </ul>
+            </div>
+
+            <div class="tech-tags" aria-label="Kiến thức và công nghệ">
+              <span class="tag">CRUD Operations</span>
+              <span class="tag">Authentication</span>
+              <span class="tag">Authorization</span>
+            </div>
+          </article>
+
+          <!-- Dự án 3 -->
+          <article class="project-card reveal" data-accent="emerald">
+            <div class="project-card__top">
+              <span class="project-index mono">PROJECT_03</span>
+              <span class="project-badge project-badge--emerald mono">Media &amp; Storage</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Trang web đăng ảnh — Snapshelf</h3>
+              <p class="project-desc">
+                Nền tảng chia sẻ hình ảnh trực tuyến, nơi nhóm tập trung giải quyết bài toán tiếp nhận,
+                xử lý tệp đa phương tiện và lưu trữ đối tượng phân tán.
+              </p>
+              <ul class="project-highlights">
+                <li>Làm chủ quy trình xử lý hình ảnh từng bước khi người dùng upload</li>
+                <li>Tích hợp lưu trữ và truy xuất tệp tin hiệu quả với hệ thống SeaweedFS</li>
+              </ul>
+            </div>
+
+            <div class="tech-tags" aria-label="Kiến thức và công nghệ">
+              <span class="tag">Image Upload Pipeline</span>
+              <span class="tag">Image Processing</span>
+              <span class="tag">SeaweedFS</span>
+            </div>
+          </article>
+
+          <!-- Dự án 4 -->
+          <article class="project-card reveal" data-accent="cyan">
+            <div class="project-card__top">
+              <span class="project-index mono">PROJECT_04</span>
+              <span class="project-badge project-badge--cyan mono">Real-time Web</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Trang web Chat-Room Real-time</h3>
+              <p class="project-desc">
+                Ứng dụng phòng trò chuyện trực tuyến cho phép nhiều người dùng kết nối đồng thời,
+                nhắn tin tức thời và chia sẻ hình ảnh ngay trong luồng hội thoại.
+              </p>
+              <ul class="project-highlights">
+                <li>Xây dựng kết nối hai chiều độ trễ thấp bằng giao thức WebSocket</li>
+                <li>Hỗ trợ gửi và hiển thị hình ảnh trực tiếp trong phòng chat real-time</li>
+              </ul>
+            </div>
+
+            <div class="tech-tags" aria-label="Kiến thức và công nghệ">
+              <span class="tag">WebSocket</span>
+              <span class="tag">Real-time Messaging</span>
+              <span class="tag">Image Sharing</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono footer-brand">&lt;DEV.TRIO /&gt; — Back-end • Front-end • QA</p>
+      <p class="footer-copy">© <span id="current-year">2026</span> Nhóm Portfolio IT. Xây dựng với HTML, CSS &amp; JavaScript thuần.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
